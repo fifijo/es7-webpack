@@ -1,3 +1,5 @@
+
+
 # ES7+ Webpack 4+ Boilerplate
 
 [![js-standard-style](https://cdn.rawgit.com/standard/standard/master/badge.svg)](http://standardjs.com)
@@ -25,7 +27,7 @@
 
 ### Development
 
-- `npm run dev` client
+- `npm run dev` starts the development server
 - `npm run build` build
 
 Then visit `http://localhost:8080/` _- or a new browser windows popped-up already -_ to preview your website
